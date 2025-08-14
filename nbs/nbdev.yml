@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "nbdev_curso"
+  site-url: "https://joseeguizportillo.github.io/nbdev_curso"
+  description: "Curso nbdev"
+  repo-branch: main
+  repo-url: "https://github.com/joseeguizportillo/nbdev_curso"
